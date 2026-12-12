@@ -41,3 +41,4 @@
 - patch 46 — nobelium quoll — rust stats cli
 - patch 47 — nobelium quoll — rust stats cli
 - patch 48 — nobelium quoll — rust stats cli
+- patch 49 — nobelium quoll — rust stats cli
