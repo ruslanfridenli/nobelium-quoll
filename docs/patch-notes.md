@@ -19,3 +19,4 @@
 - patch 24 — nobelium quoll — rust stats cli
 - patch 25 — nobelium quoll — rust stats cli
 - patch 26 — nobelium quoll — rust stats cli
+- patch 27 — nobelium quoll — rust stats cli
