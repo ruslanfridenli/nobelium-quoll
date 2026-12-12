@@ -4,3 +4,4 @@
 - patch 9 — nobelium quoll — rust stats cli
 - patch 10 — nobelium quoll — rust stats cli
 - patch 11 — nobelium quoll — rust stats cli
+- patch 12 — nobelium quoll — rust stats cli
