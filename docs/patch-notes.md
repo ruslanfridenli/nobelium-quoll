@@ -33,3 +33,4 @@
 - patch 38 — nobelium quoll — rust stats cli
 - patch 39 — nobelium quoll — rust stats cli
 - patch 40 — nobelium quoll — rust stats cli
+- patch 41 — nobelium quoll — rust stats cli
