@@ -1,2 +1,3 @@
 # patch notes
 - patch 7 — nobelium quoll — rust stats cli
+- patch 8 — nobelium quoll — rust stats cli
